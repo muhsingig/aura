@@ -113,3 +113,16 @@
 .particle {
     pointer-events: none;
 }
+
+@media (max-width: 640px) {
+    .magic-bento-card {
+        padding: 1.25rem;
+        min-height: 200px;
+    }
+    .magic-bento-card__title {
+        font-size: 1.25rem;
+    }
+    .magic-bento-card__header {
+        margin-bottom: 1rem;
+    }
+}

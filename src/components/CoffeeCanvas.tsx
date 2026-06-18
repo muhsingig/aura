@@ -55,7 +55,7 @@ export default function CoffeeCanvas({ progress }: CoffeeCanvasProps) {
 
             // Get current frame index rounded to integer
             const currentFrame = Math.min(
-                119,
+                images.length - 1,
                 Math.max(0, Math.floor(frameIndex.get()))
             );
 

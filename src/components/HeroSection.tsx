@@ -100,12 +100,12 @@ function OverlaySection({
     return (
         <motion.div
             style={{ opacity, y: isFinal ? 0 : y }} // Don't move the final one off-screen too much if we want it to stay? Or maybe just fade.
-            className={`fixed top-1/2 left-0 w-full -translate-y-1/2 flex flex-col items-center justify-center text-center p-4 z-10 ${isFinal ? '' : 'mix-blend-difference'}`}
+            className={`fixed top-1/2 left-0 w-full -translate-y-1/2 flex flex-col items-center justify-center text-center p-6 z-10 ${isFinal ? '' : 'mix-blend-difference'}`}
         >
-            <h2 className="text-4xl md:text-6xl lg:text-8xl font-heading font-bold text-brand-cream tracking-tight mb-4">
+            <h2 className="text-3xl sm:text-4xl md:text-6xl lg:text-8xl font-heading font-bold text-brand-cream tracking-tight mb-4 max-w-xs sm:max-w-lg md:max-w-4xl px-2 break-words leading-none">
                 {title}
             </h2>
-            <p className="text-lg md:text-2xl font-sans text-brand-gold max-w-2xl">
+            <p className="text-sm sm:text-lg md:text-2xl font-sans text-brand-gold max-w-xs sm:max-w-2xl px-4 leading-relaxed">
                 {subtitle}
             </p>
         </motion.div>

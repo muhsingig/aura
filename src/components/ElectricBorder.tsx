@@ -126,10 +126,14 @@ const ElectricBorder: React.FC<ElectricBorderProps> = ({
         };
     }, [color, speed, chaos, thickness]);
 
+    const isBlockOrFlex = className.split(' ').some(cls => 
+        ['block', 'inline-block', 'flex', 'inline-flex', 'grid', 'inline-grid', 'hidden'].includes(cls)
+    );
+
     return (
         <div
             ref={containerRef}
-            className={`relative inline-block ${className}`}
+            className={`relative ${isBlockOrFlex ? '' : 'inline-block'} ${className}`}
             style={{ ...style }}
         >
             <canvas
